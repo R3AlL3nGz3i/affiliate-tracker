@@ -150,5 +150,9 @@
   {
     "wallet": "0x5f7C1Ade486eF52D03F38F6363585079f8dd229c",
     "frontendName": "Pinwin"
+  },
+  {
+    "wallet": "0xd516fa0Cf36e3690F5F5866FfbBbc40c62D6aCc0",
+    "frontendName": "KiraMarket"
   }
 ]
